@@ -4,7 +4,7 @@ This repository features two visually polished Python maps created with PCA—th
 
 ---
 
-## 🌎 Map 1: Economic Capacity & Technological Readiness (PC1)
+## Map 1: Economic Capacity & Technological Readiness (PC1)
 
 
 
@@ -16,14 +16,14 @@ PC1 reflects each country’s underlying **economic capacity and EV infrastructu
 
 ---
 
-## 🍃 Map 2: Environmental Policy Orientation & Demographics (PC2)
+## Map 2: Environmental Policy Orientation & Demographics (PC2)
 
 
 
 **Description:**  
 PC2 highlights **variation in renewable energy, policy ambition, and related structural factors**:
 - **High PC2** (e.g. Norway, Switzerland, Denmark, New Zealand): advanced policies, strong renewables, or distinctive “green” national models.
-- **Low PC2** (e.g. South Korea, Japan, Mexico, Poland) indicates a less ambitious policy context—environmentally or structurally, sometimes despite technical capacity.
+- **Low PC2** (e.g., South Korea, Japan, Mexico, Poland) indicates a less ambitious policy context—environmentally or structurally, sometimes despite technical capacity.
 - The stylized visualization makes it easy to spot leaders and laggards at a glance.
 
 ---
